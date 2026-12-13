@@ -1,0 +1,9 @@
+[11:40:31 +   0.0m] dev pool split (seed 1204137157): 287 train tiles / 113 val tiles; 1584 / 634 QA pairs
+[11:44:23 +   3.9m] zero-shot dev-val acc 0.1956
+[11:50:51 +  10.3m] r16_qv_self_cross_lr0.0002       trainable=2,359,296  acc=0.3470  rank_acc=0.3423  val_loss=1.1072  (6.5 min)
+[11:55:53 +  15.4m] r4_qv_self_cross_lr0.0002        trainable=  589,824  acc=0.3091  rank_acc=0.3107  val_loss=1.7624  (5.0 min)
+[12:00:27 +  19.9m] r64_qv_self_cross_lr0.0002       trainable=9,437,184  acc=0.3659  rank_acc=0.3659  val_loss=0.8960  (4.5 min)
+[12:03:40 +  23.1m] r16_qv_self_lr0.0002             trainable=1,179,648  acc=0.3344  rank_acc=0.3375  val_loss=1.3970  (3.2 min)
+[12:11:09 +  30.6m] r16_all_linear_lr0.0002          trainable=7,667,712  acc=0.3612  rank_acc=0.3596  val_loss=0.8977  (7.5 min)
+[12:16:03 +  35.5m] r16_qv_self_cross_lr5e-05        trainable=2,359,296  acc=0.3013  rank_acc=0.3107  val_loss=2.3612  (4.9 min)
+[12:21:03 +  40.5m] r16_qv_self_cross_lr0.001        trainable=2,359,296  acc=0.3975  rank_acc=0.3991  val_loss=0.8702  (5.0 min)

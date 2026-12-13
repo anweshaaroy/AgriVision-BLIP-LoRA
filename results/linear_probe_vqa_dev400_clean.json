@@ -1,0 +1,6 @@
+{
+ "cache": "vqa_dev400_clean.npy",
+ "n_tiles": 400,
+ "accuracy": 0.4875,
+ "majority_baseline": 0.12
+}

@@ -1,0 +1,547 @@
+{
+ "cv": {
+  "n_tiles": 2400,
+  "n_fields": 995,
+  "n_qa": 13421,
+  "qa_per_tile": 5.592083333333333,
+  "by_type": {
+   "presence": 5256,
+   "identification": 2400,
+   "severity": 3166,
+   "location": 2599
+  },
+  "ambiguous_by_type": {
+   "identification": 35,
+   "severity": 516
+  },
+  "answer_distribution": {
+   "presence": [
+    [
+     "yes",
+     2628
+    ],
+    [
+     "no",
+     2628
+    ]
+   ],
+   "identification": [
+    [
+     "nutrient deficiency",
+     269
+    ],
+    [
+     "drydown",
+     268
+    ],
+    [
+     "weed cluster",
+     266
+    ],
+    [
+     "standing water",
+     265
+    ],
+    [
+     "storm damage",
+     265
+    ],
+    [
+     "waterway",
+     263
+    ],
+    [
+     "planter skip",
+     258
+    ],
+    [
+     "double planting",
+     256
+    ],
+    [
+     "end row stress",
+     255
+    ],
+    [
+     "double planting or end row stress",
+     17
+    ],
+    [
+     "double planting or planter skip",
+     6
+    ],
+    [
+     "double planting or weed cluster",
+     3
+    ],
+    [
+     "drydown or waterway",
+     2
+    ],
+    [
+     "end row stress or planter skip",
+     2
+    ],
+    [
+     "end row stress or weed cluster",
+     2
+    ],
+    [
+     "nutrient deficiency or storm damage",
+     1
+    ],
+    [
+     "standing water or weed cluster",
+     1
+    ],
+    [
+     "waterway or weed cluster",
+     1
+    ]
+   ],
+   "severity": [
+    [
+     "mild",
+     941
+    ],
+    [
+     "moderate",
+     656
+    ],
+    [
+     "none",
+     567
+    ],
+    [
+     "severe",
+     486
+    ],
+    [
+     "mild or moderate",
+     267
+    ],
+    [
+     "moderate or severe",
+     249
+    ]
+   ],
+   "location": [
+    [
+     "center",
+     935
+    ],
+    [
+     "throughout",
+     737
+    ],
+    [
+     "top",
+     164
+    ],
+    [
+     "right",
+     154
+    ],
+    [
+     "left",
+     146
+    ],
+    [
+     "bottom",
+     139
+    ],
+    [
+     "bottom left",
+     90
+    ],
+    [
+     "top right",
+     89
+    ],
+    [
+     "top left",
+     79
+    ],
+    [
+     "bottom right",
+     66
+    ]
+   ]
+  },
+  "n_captions": 9600,
+  "tiles_with_hedged_caption": 507,
+  "tiles_per_class": {
+   "double_plant": 371,
+   "drydown": 273,
+   "endrow": 294,
+   "nutrient_deficiency": 271,
+   "planter_skip": 307,
+   "storm_damage": 266,
+   "water": 268,
+   "waterway": 271,
+   "weed_cluster": 308
+  }
+ },
+ "dev": {
+  "n_tiles": 400,
+  "n_fields": 177,
+  "n_qa": 2218,
+  "qa_per_tile": 5.545,
+  "by_type": {
+   "presence": 864,
+   "identification": 400,
+   "severity": 522,
+   "location": 432
+  },
+  "ambiguous_by_type": {
+   "severity": 75,
+   "identification": 5
+  },
+  "answer_distribution": {
+   "presence": [
+    [
+     "yes",
+     432
+    ],
+    [
+     "no",
+     432
+    ]
+   ],
+   "identification": [
+    [
+     "drydown",
+     48
+    ],
+    [
+     "nutrient deficiency",
+     46
+    ],
+    [
+     "waterway",
+     45
+    ],
+    [
+     "end row stress",
+     44
+    ],
+    [
+     "weed cluster",
+     44
+    ],
+    [
+     "standing water",
+     44
+    ],
+    [
+     "planter skip",
+     43
+    ],
+    [
+     "double planting",
+     42
+    ],
+    [
+     "storm damage",
+     39
+    ],
+    [
+     "double planting or end row stress",
+     3
+    ],
+    [
+     "double planting or weed cluster",
+     1
+    ],
+    [
+     "nutrient deficiency or planter skip",
+     1
+    ]
+   ],
+   "severity": [
+    [
+     "mild",
+     185
+    ],
+    [
+     "moderate",
+     101
+    ],
+    [
+     "none",
+     90
+    ],
+    [
+     "severe",
+     71
+    ],
+    [
+     "mild or moderate",
+     38
+    ],
+    [
+     "moderate or severe",
+     37
+    ]
+   ],
+   "location": [
+    [
+     "center",
+     167
+    ],
+    [
+     "throughout",
+     105
+    ],
+    [
+     "bottom",
+     30
+    ],
+    [
+     "right",
+     24
+    ],
+    [
+     "left",
+     23
+    ],
+    [
+     "top",
+     22
+    ],
+    [
+     "bottom left",
+     19
+    ],
+    [
+     "top left",
+     15
+    ],
+    [
+     "top right",
+     15
+    ],
+    [
+     "bottom right",
+     12
+    ]
+   ]
+  },
+  "n_captions": 1600,
+  "tiles_with_hedged_caption": 75,
+  "tiles_per_class": {
+   "double_plant": 61,
+   "drydown": 48,
+   "endrow": 49,
+   "nutrient_deficiency": 51,
+   "planter_skip": 47,
+   "storm_damage": 39,
+   "water": 44,
+   "waterway": 47,
+   "weed_cluster": 46
+  }
+ },
+ "all_labelled_tiles": {
+  "n_tiles": 72661,
+  "n_fields": 2570,
+  "n_qa": 400775,
+  "qa_per_tile": 5.5156824156012165,
+  "by_type": {
+   "presence": 155534,
+   "identification": 72661,
+   "severity": 95296,
+   "location": 77284
+  },
+  "ambiguous_by_type": {
+   "severity": 14786,
+   "identification": 734
+  },
+  "answer_distribution": {
+   "presence": [
+    [
+     "yes",
+     77767
+    ],
+    [
+     "no",
+     77767
+    ]
+   ],
+   "identification": [
+    [
+     "drydown",
+     21584
+    ],
+    [
+     "nutrient deficiency",
+     16819
+    ],
+    [
+     "weed cluster",
+     12677
+    ],
+    [
+     "double planting",
+     5933
+    ],
+    [
+     "end row stress",
+     4873
+    ],
+    [
+     "waterway",
+     4035
+    ],
+    [
+     "standing water",
+     2888
+    ],
+    [
+     "planter skip",
+     2708
+    ],
+    [
+     "storm damage",
+     410
+    ],
+    [
+     "double planting or end row stress",
+     342
+    ],
+    [
+     "double planting or weed cluster",
+     117
+    ],
+    [
+     "end row stress or weed cluster",
+     85
+    ],
+    [
+     "double planting or planter skip",
+     73
+    ],
+    [
+     "nutrient deficiency or waterway",
+     28
+    ],
+    [
+     "waterway or weed cluster",
+     22
+    ],
+    [
+     "end row stress or planter skip",
+     18
+    ],
+    [
+     "nutrient deficiency or planter skip",
+     13
+    ],
+    [
+     "standing water or weed cluster",
+     12
+    ],
+    [
+     "drydown or waterway",
+     11
+    ],
+    [
+     "nutrient deficiency or storm damage",
+     6
+    ],
+    [
+     "planter skip or weed cluster",
+     5
+    ],
+    [
+     "nutrient deficiency or weed cluster",
+     1
+    ],
+    [
+     "end row stress or nutrient deficiency",
+     1
+    ]
+   ],
+   "severity": [
+    [
+     "severe",
+     23217
+    ],
+    [
+     "mild",
+     20842
+    ],
+    [
+     "moderate",
+     18439
+    ],
+    [
+     "none",
+     18012
+    ],
+    [
+     "moderate or severe",
+     8427
+    ],
+    [
+     "mild or moderate",
+     6359
+    ]
+   ],
+   "location": [
+    [
+     "throughout",
+     28086
+    ],
+    [
+     "center",
+     21639
+    ],
+    [
+     "bottom",
+     4459
+    ],
+    [
+     "left",
+     4375
+    ],
+    [
+     "top",
+     4294
+    ],
+    [
+     "right",
+     4254
+    ],
+    [
+     "top left",
+     2624
+    ],
+    [
+     "bottom left",
+     2563
+    ],
+    [
+     "bottom right",
+     2543
+    ],
+    [
+     "top right",
+     2447
+    ]
+   ]
+  },
+  "n_captions": 290644,
+  "tiles_with_hedged_caption": 14685,
+  "tiles_per_class": {
+   "double_plant": 8325,
+   "drydown": 21605,
+   "endrow": 6163,
+   "nutrient_deficiency": 16936,
+   "planter_skip": 3672,
+   "storm_damage": 441,
+   "water": 2973,
+   "waterway": 4326,
+   "weed_cluster": 13338
+  }
+ }
+}
