@@ -1,0 +1,110 @@
+{
+ "metrics": {
+  "n": 3290,
+  "acc": 0.6510638297872341,
+  "em": 0.6161094224924012,
+  "lenient": 0.658662613981763,
+  "rank_acc": 0.6544072948328268,
+  "acc_presence": 0.83125,
+  "lenient_presence": 0.83125,
+  "rank_acc_presence": 0.83359375,
+  "acc_identification": 0.565,
+  "lenient_identification": 0.6066666666666667,
+  "rank_acc_identification": 0.5833333333333334,
+  "acc_severity": 0.5790155440414507,
+  "lenient_severity": 0.5790155440414507,
+  "rank_acc_severity": 0.5764248704663213,
+  "acc_location": 0.45768025078369906,
+  "lenient_location": 0.45768025078369906,
+  "rank_acc_location": 0.4561128526645768,
+  "presence_yes_rate_pred": 0.4859375,
+  "hedge_n_ambiguous": 128,
+  "hedge_n_clear": 1244,
+  "hedge_hedge_rate_ambiguous": 0.0,
+  "hedge_hedge_rate_clear": 0.0,
+  "hedge_hedge_precision": 0.0,
+  "hedge_hedge_recall": 0.0,
+  "hedge_hedge_f1": 0.0,
+  "hedge_acc_ambiguous": 0.8984375,
+  "hedge_acc_clear": 0.5393890675241158,
+  "hedge_em_ambiguous": 0.0,
+  "prob_entropy_ambiguous": 0.6940300813589922,
+  "prob_entropy_clear": 0.6327055306985652,
+  "prob_entropy_auroc": 0.5802952114996074,
+  "prob_rank_acc": 0.5764248704663213,
+  "prob_ordinal_mae": 0.594559585492228,
+  "prob_ece": 0.05717905128249233
+ },
+ "metrics_paraphrase": {
+  "n": 3290,
+  "acc": 0.6115501519756839,
+  "em": 0.5787234042553191,
+  "lenient": 0.6185410334346505,
+  "rank_acc": 0.6258358662613982,
+  "acc_presence": 0.8125,
+  "lenient_presence": 0.8125,
+  "rank_acc_presence": 0.81484375,
+  "acc_identification": 0.555,
+  "lenient_identification": 0.5933333333333334,
+  "rank_acc_identification": 0.5783333333333334,
+  "acc_severity": 0.5012953367875648,
+  "lenient_severity": 0.5012953367875648,
+  "rank_acc_severity": 0.533678756476684,
+  "acc_location": 0.3949843260188088,
+  "lenient_location": 0.3949843260188088,
+  "rank_acc_location": 0.40282131661442006,
+  "presence_yes_rate_pred": 0.45625,
+  "hedge_n_ambiguous": 128,
+  "hedge_n_clear": 1244,
+  "hedge_hedge_rate_ambiguous": 0.0,
+  "hedge_hedge_rate_clear": 0.0,
+  "hedge_hedge_precision": 0.0,
+  "hedge_hedge_recall": 0.0,
+  "hedge_hedge_f1": 0.0,
+  "hedge_acc_ambiguous": 0.84375,
+  "hedge_acc_clear": 0.4919614147909968,
+  "hedge_em_ambiguous": 0.0,
+  "prob_entropy_ambiguous": 0.7435046598022336,
+  "prob_entropy_clear": 0.6806033048612864,
+  "prob_entropy_auroc": 0.5799220147477062,
+  "prob_rank_acc": 0.533678756476684,
+  "prob_ordinal_mae": 0.655440414507772,
+  "prob_ece": 0.06394170842331309
+ },
+ "train": {
+  "history": [
+   {
+    "epoch": 1,
+    "train_loss": 2.3830088717596873,
+    "val_loss": 0.8014430864521092
+   },
+   {
+    "epoch": 2,
+    "train_loss": 1.9112418074356883,
+    "val_loss": 0.7320276578921947
+   },
+   {
+    "epoch": 3,
+    "train_loss": 1.8246374201953859,
+    "val_loss": 0.6437058143642326
+   },
+   {
+    "epoch": 4,
+    "train_loss": 1.766357507920803,
+    "val_loss": 0.6562351119030548
+   },
+   {
+    "epoch": 5,
+    "train_loss": 1.7279846919210333,
+    "val_loss": 0.6520964479060026
+   }
+  ],
+  "best_epoch": 3,
+  "train_seconds": 1408.8019154071808
+ },
+ "params": {
+  "trainable_params": 2359296,
+  "total_params": 363589436
+ },
+ "_minutes": 26.932730782032014
+}

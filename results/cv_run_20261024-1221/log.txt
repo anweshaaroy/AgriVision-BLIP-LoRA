@@ -1,0 +1,277 @@
+[12:21:12 +   0.0m] LoRA setting from dev-pool sweep: r16_qv_self_cross_lr0.001 (dev acc 0.3975)
+[12:21:12 +   0.0m] run cv_run_20261024-1221: split seed 604022635; folds 1200/600 tiles; 1200/600 tiles; 1200/600 tiles
+[12:21:13 +   0.0m] encoding CV pool with the caption ViT ...
+[12:36:58 +  15.8m] encoding CV pool with the VQA ViT ...
+[12:52:38 +  31.4m] === fold 0: fit 1057 / val 143 / test 600 tiles; 3290 test QA pairs
+[12:52:41 +  31.5m]     captioned 8/600 (0.40s/tile)
+[12:53:52 +  32.7m]     captioned 208/600 (0.36s/tile)
+[12:54:47 +  33.6m]     captioned 408/600 (0.32s/tile)
+[12:55:42 +  34.5m] fold 0: zeroshot_caption done in 3.1 min -> bleu4=0.1041, rougeL=0.2911, cider=0.0146, mention_f1=0.0351
+[12:55:45 +  34.6m]     answered 16/600 tiles (0.16s/tile)
+[12:56:09 +  35.0m]     answered 176/600 tiles (0.15s/tile)
+[12:56:36 +  35.4m]     answered 336/600 tiles (0.16s/tile)
+[12:57:00 +  35.8m]     answered 496/600 tiles (0.16s/tile)
+[12:57:20 +  36.1m]     answered 16/600 tiles (0.16s/tile)
+[12:57:50 +  36.6m]     answered 176/600 tiles (0.18s/tile)
+[12:58:19 +  37.1m]     answered 336/600 tiles (0.18s/tile)
+[12:58:46 +  37.6m]     answered 496/600 tiles (0.18s/tile)
+[12:59:05 +  37.9m] fold 0: zeroshot_vqa done in 3.4 min -> acc=0.2094, lenient=0.2623, rank_acc=0.2760
+[12:59:58 +  38.8m]     [caption] ep 1 step 25/268 loss 4.4418 (2.08s/step)
+[13:00:45 +  39.6m]     [caption] ep 1 step 50/268 loss 3.5072 (1.99s/step)
+[13:01:23 +  40.2m]     [caption] epoch 1: {'epoch': 1, 'train_loss': 3.234126147939198, 'val_loss': 1.273478943151194}
+[13:01:38 +  40.4m]     [caption] ep 2 step 75/268 loss 2.3803 (2.04s/step)
+[13:02:25 +  41.2m]     [caption] ep 2 step 100/268 loss 2.3467 (1.99s/step)
+[13:03:11 +  42.0m]     [caption] ep 2 step 125/268 loss 2.3261 (1.96s/step)
+[13:03:31 +  42.3m]     [caption] epoch 2: {'epoch': 2, 'train_loss': 2.3203314702902267, 'val_loss': 1.1645830261123764}
+[13:03:59 +  42.8m]     [caption] ep 3 step 150/268 loss 2.2557 (1.96s/step)
+[13:04:45 +  43.6m]     [caption] ep 3 step 175/268 loss 2.2458 (1.94s/step)
+[13:05:32 +  44.3m]     [caption] ep 3 step 200/268 loss 2.2413 (1.93s/step)
+[13:05:36 +  44.4m]     [caption] epoch 3: {'epoch': 3, 'train_loss': 2.2400445012903925, 'val_loss': 1.0660363260682646}
+[13:06:18 +  45.1m]     [caption] ep 4 step 225/268 loss 2.2118 (1.92s/step)
+[13:07:02 +  45.8m]     [caption] ep 4 step 250/268 loss 2.2156 (1.91s/step)
+[13:07:36 +  46.4m]     [caption] epoch 4: {'epoch': 4, 'train_loss': 2.211012270913195, 'val_loss': 1.0666472703426868}
+[13:07:44 +  46.5m]     captioned 8/600 (0.91s/tile)
+[13:10:29 +  49.3m]     captioned 208/600 (0.83s/tile)
+[13:13:20 +  52.1m]     captioned 408/600 (0.84s/tile)
+[13:16:04 +  54.9m] fold 0: lora_caption done in 17.0 min -> bleu4=0.3601, rougeL=0.6058, cider=0.6188, mention_f1=0.4128
+[13:16:59 +  55.8m]     [vqa] ep 1 step 25/665 loss 3.6154 (2.17s/step)
+[13:17:55 +  56.7m]     [vqa] ep 1 step 50/665 loss 2.9286 (2.21s/step)
+[13:18:48 +  57.6m]     [vqa] ep 1 step 75/665 loss 2.6620 (2.17s/step)
+[13:19:40 +  58.5m]     [vqa] ep 1 step 100/665 loss 2.5131 (2.16s/step)
+[13:20:29 +  59.3m]     [vqa] ep 1 step 125/665 loss 2.4057 (2.12s/step)
+[13:20:55 +  59.7m]     [vqa] epoch 1: {'epoch': 1, 'train_loss': 2.3830088717596873, 'val_loss': 0.8014430864521092}
+[13:21:32 +  60.3m]     [vqa] ep 2 step 150/665 loss 1.9300 (2.18s/step)
+[13:22:25 +  61.2m]     [vqa] ep 2 step 175/665 loss 1.9288 (2.17s/step)
+[13:23:15 +  62.1m]     [vqa] ep 2 step 200/665 loss 1.9144 (2.15s/step)
+[13:24:02 +  62.8m]     [vqa] ep 2 step 225/665 loss 1.9220 (2.12s/step)
+[13:24:49 +  63.6m]     [vqa] ep 2 step 250/665 loss 1.9186 (2.10s/step)
+[13:25:28 +  64.3m]     [vqa] epoch 2: {'epoch': 2, 'train_loss': 1.9112418074356883, 'val_loss': 0.7320276578921947}
+[13:25:46 +  64.6m]     [vqa] ep 3 step 275/665 loss 1.8481 (2.11s/step)
+[13:26:36 +  65.4m]     [vqa] ep 3 step 300/665 loss 1.8589 (2.11s/step)
+[13:27:25 +  66.2m]     [vqa] ep 3 step 325/665 loss 1.8428 (2.09s/step)
+[13:28:16 +  67.1m]     [vqa] ep 3 step 350/665 loss 1.8317 (2.09s/step)
+[13:29:07 +  67.9m]     [vqa] ep 3 step 375/665 loss 1.8307 (2.09s/step)
+[13:30:06 +  68.9m]     [vqa] epoch 3: {'epoch': 3, 'train_loss': 1.8246374201953859, 'val_loss': 0.6437058143642326}
+[13:30:09 +  69.0m]     [vqa] ep 4 step 400/665 loss 1.7301 (2.11s/step)
+[13:31:01 +  69.8m]     [vqa] ep 4 step 425/665 loss 1.7982 (2.11s/step)
+[13:31:52 +  70.7m]     [vqa] ep 4 step 450/665 loss 1.7828 (2.11s/step)
+[13:32:42 +  71.5m]     [vqa] ep 4 step 475/665 loss 1.7783 (2.10s/step)
+[13:33:37 +  72.4m]     [vqa] ep 4 step 500/665 loss 1.7693 (2.10s/step)
+[13:34:26 +  73.2m]     [vqa] ep 4 step 525/665 loss 1.7708 (2.10s/step)
+[13:34:50 +  73.6m]     [vqa] epoch 4: {'epoch': 4, 'train_loss': 1.766357507920803, 'val_loss': 0.6562351119030548}
+[13:35:27 +  74.3m]     [vqa] ep 5 step 550/665 loss 1.7043 (2.11s/step)
+[13:36:17 +  75.1m]     [vqa] ep 5 step 575/665 loss 1.7258 (2.11s/step)
+[13:37:08 +  75.9m]     [vqa] ep 5 step 600/665 loss 1.7264 (2.11s/step)
+[13:38:00 +  76.8m]     [vqa] ep 5 step 625/665 loss 1.7291 (2.11s/step)
+[13:38:54 +  77.7m]     [vqa] ep 5 step 650/665 loss 1.7267 (2.11s/step)
+[13:39:33 +  78.4m]     [vqa] epoch 5: {'epoch': 5, 'train_loss': 1.7279846919210333, 'val_loss': 0.6520964479060026}
+[13:39:36 +  78.4m]     answered 16/600 tiles (0.18s/tile)
+[13:40:02 +  78.8m]     answered 176/600 tiles (0.16s/tile)
+[13:40:27 +  79.3m]     answered 336/600 tiles (0.16s/tile)
+[13:40:53 +  79.7m]     answered 496/600 tiles (0.16s/tile)
+[13:41:11 +  80.0m]     answered 16/600 tiles (0.17s/tile)
+[13:41:39 +  80.5m]     answered 176/600 tiles (0.17s/tile)
+[13:42:09 +  81.0m]     answered 336/600 tiles (0.18s/tile)
+[13:42:40 +  81.5m]     answered 496/600 tiles (0.18s/tile)
+[13:43:00 +  81.8m] fold 0: lora_vqa done in 26.9 min -> acc=0.6511, lenient=0.6587, rank_acc=0.6544
+[13:44:00 +  82.8m]     [vqa] ep 1 step 25/665 loss 3.5277 (2.37s/step)
+[13:45:10 +  84.0m]     [vqa] ep 1 step 50/665 loss 2.8660 (2.59s/step)
+[13:46:19 +  85.1m]     [vqa] ep 1 step 75/665 loss 2.6103 (2.65s/step)
+[13:47:29 +  86.3m]     [vqa] ep 1 step 100/665 loss 2.4684 (2.68s/step)
+[13:48:28 +  87.3m]     [vqa] ep 1 step 125/665 loss 2.3655 (2.62s/step)
+[13:49:04 +  87.9m]     [vqa] epoch 1: {'epoch': 1, 'train_loss': 2.343143059795064, 'val_loss': 0.7629796669773422}
+[13:49:42 +  88.5m]     [vqa] ep 2 step 150/665 loss 1.9016 (2.68s/step)
+[13:50:37 +  89.4m]     [vqa] ep 2 step 175/665 loss 1.9025 (2.61s/step)
+[13:51:32 +  90.3m]     [vqa] ep 2 step 200/665 loss 1.8868 (2.56s/step)
+[13:52:25 +  91.2m]     [vqa] ep 2 step 225/665 loss 1.8953 (2.51s/step)
+[13:53:17 +  92.1m]     [vqa] ep 2 step 250/665 loss 1.8906 (2.47s/step)
+[13:54:01 +  92.8m]     [vqa] epoch 2: {'epoch': 2, 'train_loss': 1.8839864058602125, 'val_loss': 0.7002031709698586}
+[13:54:21 +  93.2m]     [vqa] ep 3 step 275/665 loss 1.8130 (2.48s/step)
+[13:55:11 +  94.0m]     [vqa] ep 3 step 300/665 loss 1.8314 (2.44s/step)
+[13:56:04 +  94.9m]     [vqa] ep 3 step 325/665 loss 1.8178 (2.41s/step)
+[13:56:57 +  95.7m]     [vqa] ep 3 step 350/665 loss 1.8088 (2.39s/step)
+[13:57:49 +  96.6m]     [vqa] ep 3 step 375/665 loss 1.8054 (2.37s/step)
+[13:58:49 +  97.6m]     [vqa] epoch 3: {'epoch': 3, 'train_loss': 1.8001649057058464, 'val_loss': 0.6259901154498513}
+[13:58:52 +  97.7m]     [vqa] ep 4 step 400/665 loss 1.6820 (2.38s/step)
+[13:59:47 +  98.6m]     [vqa] ep 4 step 425/665 loss 1.7731 (2.37s/step)
+[14:00:39 +  99.4m]     [vqa] ep 4 step 450/665 loss 1.7575 (2.35s/step)
+[14:01:35 + 100.4m]     [vqa] ep 4 step 475/665 loss 1.7521 (2.35s/step)
+[14:02:31 + 101.3m]     [vqa] ep 4 step 500/665 loss 1.7434 (2.34s/step)
+[14:03:24 + 102.2m]     [vqa] ep 4 step 525/665 loss 1.7461 (2.33s/step)
+[14:03:50 + 102.6m]     [vqa] epoch 4: {'epoch': 4, 'train_loss': 1.7409363617574363, 'val_loss': 0.6348236605748658}
+[14:04:32 + 103.3m]     [vqa] ep 5 step 550/665 loss 1.6692 (2.35s/step)
+[14:05:30 + 104.3m]     [vqa] ep 5 step 575/665 loss 1.6975 (2.35s/step)
+[14:06:29 + 105.3m]     [vqa] ep 5 step 600/665 loss 1.7000 (2.35s/step)
+[14:07:25 + 106.2m]     [vqa] ep 5 step 625/665 loss 1.7046 (2.34s/step)
+[14:08:19 + 107.1m]     [vqa] ep 5 step 650/665 loss 1.7027 (2.34s/step)
+[14:09:04 + 107.9m]     [vqa] epoch 5: {'epoch': 5, 'train_loss': 1.702888544340779, 'val_loss': 0.6215976835986917}
+[14:09:08 + 107.9m]     answered 16/600 tiles (0.21s/tile)
+[14:09:37 + 108.4m]     answered 176/600 tiles (0.19s/tile)
+[14:10:08 + 108.9m]     answered 336/600 tiles (0.19s/tile)
+[14:10:38 + 109.4m]     answered 496/600 tiles (0.19s/tile)
+[14:11:01 + 109.8m]     answered 16/600 tiles (0.21s/tile)
+[14:11:32 + 110.3m]     answered 176/600 tiles (0.20s/tile)
+[14:12:00 + 110.8m]     answered 336/600 tiles (0.19s/tile)
+[14:12:30 + 111.3m]     answered 496/600 tiles (0.19s/tile)
+[14:12:49 + 111.6m] fold 0: lora_hard_vqa done in 29.8 min -> acc=0.6739, lenient=0.6875, rank_acc=0.6796
+[14:14:54 + 113.7m]   robustness clean              zeroshot vqa acc=0.2244 rank=0.2793 caption bleu4=0.1125 mentionF1=0.0706
+[14:18:01 + 116.8m]   robustness clean              lora     vqa acc=0.6334 rank=0.6359 caption bleu4=0.3582 mentionF1=0.3603
+[14:20:07 + 118.9m]   robustness gauss_noise_0.05   zeroshot vqa acc=0.2170 rank=0.2756 caption bleu4=0.0911 mentionF1=0.0471
+[14:23:25 + 122.2m]   robustness gauss_noise_0.05   lora     vqa acc=0.6047 rank=0.6060 caption bleu4=0.3603 mentionF1=0.3733
+[14:25:30 + 124.3m]   robustness gauss_noise_0.10   zeroshot vqa acc=0.2157 rank=0.2756 caption bleu4=0.0788 mentionF1=0.0479
+[14:28:44 + 127.5m]   robustness gauss_noise_0.10   lora     vqa acc=0.5661 rank=0.5773 caption bleu4=0.3551 mentionF1=0.3393
+[14:30:51 + 129.7m]   robustness blur_2             zeroshot vqa acc=0.2182 rank=0.2781 caption bleu4=0.0671 mentionF1=0.0353
+[14:34:07 + 132.9m]   robustness blur_2             lora     vqa acc=0.6060 rank=0.6097 caption bleu4=0.3581 mentionF1=0.3891
+[14:36:14 + 135.0m]   robustness jpeg_10            zeroshot vqa acc=0.2107 rank=0.2706 caption bleu4=0.0579 mentionF1=0.0732
+[14:39:17 + 138.1m]   robustness jpeg_10            lora     vqa acc=0.5474 rank=0.5524 caption bleu4=0.3513 mentionF1=0.2796
+[14:41:24 + 140.2m]   robustness dark_0.6           zeroshot vqa acc=0.2157 rank=0.2706 caption bleu4=0.1041 mentionF1=0.0727
+[14:44:34 + 143.4m]   robustness dark_0.6           lora     vqa acc=0.6010 rank=0.6110 caption bleu4=0.3539 mentionF1=0.3664
+[14:46:40 + 145.5m]   robustness haze_0.4           zeroshot vqa acc=0.2145 rank=0.2731 caption bleu4=0.0757 mentionF1=0.0355
+[14:49:50 + 148.6m]   robustness haze_0.4           lora     vqa acc=0.5723 rank=0.5786 caption bleu4=0.3460 mentionF1=0.3341
+[14:49:51 + 148.6m] fold 0: robustness done in 37.0 min -> 
+[14:49:51 + 148.6m] === fold 1: fit 1085 / val 115 / test 600 tiles; 3406 test QA pairs
+[14:49:53 + 148.7m]     captioned 8/600 (0.30s/tile)
+[14:51:34 + 150.4m]     captioned 208/600 (0.50s/tile)
+[14:53:09 + 152.0m]     captioned 408/600 (0.49s/tile)
+[14:54:30 + 153.3m] fold 1: zeroshot_caption done in 4.7 min -> bleu4=0.1039, rougeL=0.2887, cider=0.0144, mention_f1=0.0418
+[14:54:33 + 153.4m]     answered 16/600 tiles (0.20s/tile)
+[14:54:57 + 153.8m]     answered 176/600 tiles (0.15s/tile)
+[14:55:23 + 154.2m]     answered 336/600 tiles (0.16s/tile)
+[14:55:52 + 154.7m]     answered 496/600 tiles (0.17s/tile)
+[14:56:13 + 155.0m]     answered 16/600 tiles (0.17s/tile)
+[14:56:37 + 155.4m]     answered 176/600 tiles (0.15s/tile)
+[14:57:04 + 155.9m]     answered 336/600 tiles (0.16s/tile)
+[14:57:32 + 156.3m]     answered 496/600 tiles (0.16s/tile)
+[14:57:49 + 156.6m] fold 1: zeroshot_vqa done in 3.3 min -> acc=0.2096, lenient=0.2616, rank_acc=0.2866
+[14:58:43 + 157.5m]     [caption] ep 1 step 25/272 loss 4.3945 (2.17s/step)
+[14:59:32 + 158.3m]     [caption] ep 1 step 50/272 loss 3.4760 (2.06s/step)
+[15:00:13 + 159.0m]     [caption] epoch 1: {'epoch': 1, 'train_loss': 3.1960540063240948, 'val_loss': 1.300962375557941}
+[15:00:27 + 159.3m]     [caption] ep 2 step 75/272 loss 2.3907 (2.10s/step)
+[15:01:17 + 160.1m]     [caption] ep 2 step 100/272 loss 2.3531 (2.07s/step)
+[15:02:05 + 160.9m]     [caption] ep 2 step 125/272 loss 2.3344 (2.05s/step)
+[15:02:32 + 161.3m]     [caption] epoch 2: {'epoch': 2, 'train_loss': 2.3250717135036694, 'val_loss': 1.1686354699342147}
+[15:02:59 + 161.8m]     [caption] ep 3 step 150/272 loss 2.2525 (2.07s/step)
+[15:03:46 + 162.6m]     [caption] ep 3 step 175/272 loss 2.2390 (2.04s/step)
+[15:04:32 + 163.3m]     [caption] ep 3 step 200/272 loss 2.2367 (2.01s/step)
+[15:04:44 + 163.5m]     [caption] epoch 3: {'epoch': 3, 'train_loss': 2.2357746608117046, 'val_loss': 1.1292906895927761}
+[15:05:25 + 164.2m]     [caption] ep 4 step 225/272 loss 2.2081 (2.03s/step)
+[15:06:12 + 165.0m]     [caption] ep 4 step 250/272 loss 2.2043 (2.01s/step)
+[15:06:59 + 165.8m]     [caption] epoch 4: {'epoch': 4, 'train_loss': 2.20212203614852, 'val_loss': 1.1263393878936767}
+[15:07:06 + 165.9m]     captioned 8/600 (0.89s/tile)
+[15:10:17 + 169.1m]     captioned 208/600 (0.95s/tile)
+[15:13:23 + 172.2m]     captioned 408/600 (0.94s/tile)
+[15:16:28 + 175.3m] fold 1: lora_caption done in 18.6 min -> bleu4=0.4017, rougeL=0.6264, cider=0.8389, mention_f1=0.4506
+[15:17:27 + 176.3m]     [vqa] ep 1 step 25/680 loss 3.7168 (2.34s/step)
+[15:18:23 + 177.2m]     [vqa] ep 1 step 50/680 loss 2.9728 (2.30s/step)
+[15:19:19 + 178.1m]     [vqa] ep 1 step 75/680 loss 2.7050 (2.27s/step)
+[15:20:17 + 179.1m]     [vqa] ep 1 step 100/680 loss 2.5359 (2.28s/step)
+[15:21:08 + 179.9m]     [vqa] ep 1 step 125/680 loss 2.4299 (2.23s/step)
+[15:21:39 + 180.5m]     [vqa] epoch 1: {'epoch': 1, 'train_loss': 2.39557746052742, 'val_loss': 0.832145729480864}
+[15:22:08 + 180.9m]     [vqa] ep 2 step 150/680 loss 1.9068 (2.26s/step)
+[15:23:02 + 181.8m]     [vqa] ep 2 step 175/680 loss 1.9038 (2.25s/step)
+[15:23:57 + 182.8m]     [vqa] ep 2 step 200/680 loss 1.8968 (2.24s/step)
+[15:24:50 + 183.6m]     [vqa] ep 2 step 225/680 loss 1.8899 (2.23s/step)
+[15:25:45 + 184.5m]     [vqa] ep 2 step 250/680 loss 1.8949 (2.22s/step)
+[15:26:42 + 185.5m]     [vqa] epoch 2: {'epoch': 2, 'train_loss': 1.8935618838843178, 'val_loss': 0.7870186954982333}
+[15:26:49 + 185.6m]     [vqa] ep 3 step 275/680 loss 1.7320 (2.26s/step)
+[15:27:45 + 186.6m]     [vqa] ep 3 step 300/680 loss 1.7964 (2.26s/step)
+[15:28:38 + 187.4m]     [vqa] ep 3 step 325/680 loss 1.8037 (2.24s/step)
+[15:29:34 + 188.4m]     [vqa] ep 3 step 350/680 loss 1.8067 (2.24s/step)
+[15:30:30 + 189.3m]     [vqa] ep 3 step 375/680 loss 1.8086 (2.24s/step)
+[15:31:24 + 190.2m]     [vqa] ep 3 step 400/680 loss 1.8056 (2.24s/step)
+[15:31:51 + 190.7m]     [vqa] epoch 3: {'epoch': 3, 'train_loss': 1.8021879730855717, 'val_loss': 0.7555373970951352}
+[15:32:27 + 191.3m]     [vqa] ep 4 step 425/680 loss 1.7361 (2.26s/step)
+[15:33:20 + 192.1m]     [vqa] ep 4 step 450/680 loss 1.7410 (2.25s/step)
+[15:34:11 + 193.0m]     [vqa] ep 4 step 475/680 loss 1.7506 (2.24s/step)
+[15:35:01 + 193.8m]     [vqa] ep 4 step 500/680 loss 1.7514 (2.22s/step)
+[15:35:51 + 194.7m]     [vqa] ep 4 step 525/680 loss 1.7479 (2.21s/step)
+[15:36:38 + 195.4m]     [vqa] epoch 4: {'epoch': 4, 'train_loss': 1.7442807660383337, 'val_loss': 0.7723979635143673}
+[15:36:51 + 195.7m]     [vqa] ep 5 step 550/680 loss 1.6954 (2.22s/step)
+[15:37:46 + 196.6m]     [vqa] ep 5 step 575/680 loss 1.7325 (2.22s/step)
+[15:38:38 + 197.4m]     [vqa] ep 5 step 600/680 loss 1.7200 (2.22s/step)
+[15:39:32 + 198.3m]     [vqa] ep 5 step 625/680 loss 1.7197 (2.21s/step)
+[15:40:27 + 199.3m]     [vqa] ep 5 step 650/680 loss 1.7143 (2.21s/step)
+[15:41:21 + 200.2m]     [vqa] ep 5 step 675/680 loss 1.7085 (2.21s/step)
+[15:41:40 + 200.5m]     [vqa] epoch 5: {'epoch': 5, 'train_loss': 1.707106416716295, 'val_loss': 0.7808773576558291}
+[15:41:43 + 200.5m]     answered 16/600 tiles (0.19s/tile)
+[15:42:12 + 201.0m]     answered 176/600 tiles (0.18s/tile)
+[15:42:38 + 201.4m]     answered 336/600 tiles (0.17s/tile)
+[15:43:10 + 202.0m]     answered 496/600 tiles (0.18s/tile)
+[15:43:35 + 202.4m]     answered 16/600 tiles (0.21s/tile)
+[15:44:20 + 203.1m]     answered 176/600 tiles (0.28s/tile)
+[15:44:58 + 203.8m]     answered 336/600 tiles (0.26s/tile)
+[15:45:30 + 204.3m]     answered 496/600 tiles (0.24s/tile)
+[15:45:53 + 204.7m] fold 1: lora_vqa done in 29.4 min -> acc=0.6342, lenient=0.6400, rank_acc=0.6486
+[15:45:53 + 204.7m] === fold 2: fit 1069 / val 131 / test 600 tiles; 3349 test QA pairs
+[15:45:56 + 204.7m]     captioned 8/600 (0.43s/tile)
+[15:47:04 + 205.9m]     captioned 208/600 (0.34s/tile)
+[15:48:15 + 207.1m]     captioned 408/600 (0.35s/tile)
+[15:49:31 + 208.3m] fold 2: zeroshot_caption done in 3.6 min -> bleu4=0.0937, rougeL=0.2850, cider=0.0120, mention_f1=0.0347
+[15:49:35 + 208.4m]     answered 16/600 tiles (0.22s/tile)
+[15:50:05 + 208.9m]     answered 176/600 tiles (0.19s/tile)
+[15:50:36 + 209.4m]     answered 336/600 tiles (0.19s/tile)
+[15:51:06 + 209.9m]     answered 496/600 tiles (0.19s/tile)
+[15:51:29 + 210.3m]     answered 16/600 tiles (0.17s/tile)
+[15:52:16 + 211.1m]     answered 176/600 tiles (0.29s/tile)
+[15:52:51 + 211.7m]     answered 336/600 tiles (0.25s/tile)
+[15:53:44 + 212.5m]     answered 496/600 tiles (0.28s/tile)
+[15:54:04 + 212.9m] fold 2: zeroshot_vqa done in 4.5 min -> acc=0.2174, lenient=0.2628, rank_acc=0.2896
+[15:55:01 + 213.8m]     [caption] ep 1 step 25/268 loss 4.4379 (2.29s/step)
+[15:55:56 + 214.7m]     [caption] ep 1 step 50/268 loss 3.5129 (2.25s/step)
+[15:56:39 + 215.5m]     [caption] epoch 1: {'epoch': 1, 'train_loss': 3.2365657607121254, 'val_loss': 1.250157818539452}
+[15:56:57 + 215.7m]     [caption] ep 2 step 75/268 loss 2.3659 (2.30s/step)
+[15:57:54 + 216.7m]     [caption] ep 2 step 100/268 loss 2.3335 (2.30s/step)
+[15:58:51 + 217.7m]     [caption] ep 2 step 125/268 loss 2.3244 (2.30s/step)
+[15:59:19 + 218.1m]     [caption] epoch 2: {'epoch': 2, 'train_loss': 2.316896958137626, 'val_loss': 1.1320640230906829}
+[15:59:56 + 218.7m]     [caption] ep 3 step 150/268 loss 2.2567 (2.35s/step)
+[16:00:54 + 219.7m]     [caption] ep 3 step 175/268 loss 2.2508 (2.35s/step)
+[16:01:52 + 220.7m]     [caption] ep 3 step 200/268 loss 2.2453 (2.34s/step)
+[16:02:01 + 220.8m]     [caption] epoch 3: {'epoch': 3, 'train_loss': 2.245093751309523, 'val_loss': 1.0851133324717748}
+[16:02:53 + 221.7m]     [caption] ep 4 step 225/268 loss 2.2098 (2.35s/step)
+[16:03:46 + 222.6m]     [caption] ep 4 step 250/268 loss 2.2141 (2.33s/step)
+[16:04:30 + 223.3m]     [caption] epoch 4: {'epoch': 4, 'train_loss': 2.2100988430763358, 'val_loss': 1.0924319074354099}
+[16:04:39 + 223.5m]     captioned 8/600 (1.08s/tile)
+[16:07:56 + 226.7m]     captioned 208/600 (0.99s/tile)
+[16:10:56 + 229.7m]     captioned 408/600 (0.94s/tile)
+[16:13:48 + 232.6m] fold 2: lora_caption done in 19.7 min -> bleu4=0.3864, rougeL=0.6131, cider=0.6902, mention_f1=0.4046
+[16:14:48 + 233.6m]     [vqa] ep 1 step 25/670 loss 3.6197 (2.39s/step)
+[16:15:47 + 234.6m]     [vqa] ep 1 step 50/670 loss 2.9397 (2.38s/step)
+[16:16:42 + 235.5m]     [vqa] ep 1 step 75/670 loss 2.6604 (2.32s/step)
+[16:17:36 + 236.4m]     [vqa] ep 1 step 100/670 loss 2.5052 (2.28s/step)
+[16:18:29 + 237.3m]     [vqa] ep 1 step 125/670 loss 2.3967 (2.25s/step)
+[16:18:58 + 237.8m]     [vqa] epoch 1: {'epoch': 1, 'train_loss': 2.3780205667908514, 'val_loss': 0.8998968966792678}
+[16:19:30 + 238.3m]     [vqa] ep 2 step 150/670 loss 1.9611 (2.28s/step)
+[16:20:20 + 239.1m]     [vqa] ep 2 step 175/670 loss 1.9432 (2.24s/step)
+[16:21:10 + 240.0m]     [vqa] ep 2 step 200/670 loss 1.9235 (2.21s/step)
+[16:22:04 + 240.9m]     [vqa] ep 2 step 225/670 loss 1.9049 (2.20s/step)
+[16:22:59 + 241.8m]     [vqa] ep 2 step 250/670 loss 1.8908 (2.20s/step)
+[16:23:49 + 242.6m]     [vqa] epoch 2: {'epoch': 2, 'train_loss': 1.8902361713238616, 'val_loss': 0.7892770828487717}
+[16:24:03 + 242.9m]     [vqa] ep 3 step 275/670 loss 1.7713 (2.24s/step)
+[16:24:58 + 243.8m]     [vqa] ep 3 step 300/670 loss 1.7984 (2.23s/step)
+[16:25:50 + 244.6m]     [vqa] ep 3 step 325/670 loss 1.8066 (2.22s/step)
+[16:26:45 + 245.5m]     [vqa] ep 3 step 350/670 loss 1.8033 (2.22s/step)
+[16:27:37 + 246.4m]     [vqa] ep 3 step 375/670 loss 1.8051 (2.21s/step)
+[16:28:33 + 247.4m]     [vqa] ep 3 step 400/670 loss 1.7959 (2.21s/step)
+[16:28:50 + 247.6m]     [vqa] epoch 3: {'epoch': 3, 'train_loss': 1.7943738636685842, 'val_loss': 0.7325114526342009}
+[16:29:43 + 248.5m]     [vqa] ep 4 step 425/670 loss 1.7509 (2.25s/step)
+[16:30:43 + 249.5m]     [vqa] ep 4 step 450/670 loss 1.7546 (2.25s/step)
+[16:31:37 + 250.4m]     [vqa] ep 4 step 475/670 loss 1.7495 (2.25s/step)
+[16:32:32 + 251.3m]     [vqa] ep 4 step 500/670 loss 1.7406 (2.25s/step)
+[16:33:30 + 252.3m]     [vqa] ep 4 step 525/670 loss 1.7351 (2.25s/step)
+[16:34:08 + 252.9m]     [vqa] epoch 4: {'epoch': 4, 'train_loss': 1.7355704912498815, 'val_loss': 0.710503426806949}
+[16:34:40 + 253.5m]     [vqa] ep 5 step 550/670 loss 1.7247 (2.28s/step)
+[16:35:33 + 254.3m]     [vqa] ep 5 step 575/670 loss 1.7044 (2.27s/step)
+[16:36:25 + 255.2m]     [vqa] ep 5 step 600/670 loss 1.7034 (2.26s/step)
+[16:37:16 + 256.1m]     [vqa] ep 5 step 625/670 loss 1.7016 (2.25s/step)
+[16:38:06 + 256.9m]     [vqa] ep 5 step 650/670 loss 1.7048 (2.24s/step)
+[16:39:00 + 257.8m]     [vqa] epoch 5: {'epoch': 5, 'train_loss': 1.7019836751382742, 'val_loss': 0.7139519547747675}
+[16:39:03 + 257.8m]     answered 16/600 tiles (0.15s/tile)
+[16:39:31 + 258.3m]     answered 176/600 tiles (0.17s/tile)
+[16:39:58 + 258.8m]     answered 336/600 tiles (0.17s/tile)
+[16:40:30 + 259.3m]     answered 496/600 tiles (0.18s/tile)
+[16:40:52 + 259.7m]     answered 16/600 tiles (0.18s/tile)
+[16:41:22 + 260.2m]     answered 176/600 tiles (0.19s/tile)
+[16:41:51 + 260.7m]     answered 336/600 tiles (0.19s/tile)
+[16:42:21 + 261.2m]     answered 496/600 tiles (0.19s/tile)
+[16:42:40 + 261.5m] fold 2: lora_vqa done in 28.9 min -> acc=0.6336, lenient=0.6411, rank_acc=0.6453
+[16:42:40 + 261.5m] summary written to /home/user/work/AgriVision-BLIP-LoRA/results/cv_run_20261024-1221/summary.json

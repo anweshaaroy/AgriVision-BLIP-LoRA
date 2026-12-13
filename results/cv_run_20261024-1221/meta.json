@@ -1,0 +1,106 @@
+{
+ "split_seed": 604022635,
+ "config": {
+  "seed": 2026,
+  "paths": {
+   "data_root": "/home/user/work/AgriVision-BLIP-LoRA/data/Agriculture-Vision-2021",
+   "ckpt_dir": "/home/user/work/AgriVision-BLIP-LoRA/checkpoints",
+   "work_dir": "/home/user/work/AgriVision-BLIP-LoRA/work",
+   "results_dir": "/home/user/work/AgriVision-BLIP-LoRA/results"
+  },
+  "data": {
+   "source_splits": [
+    "train",
+    "val"
+   ],
+   "n_images": 2400,
+   "n_dev_images": 400,
+   "min_valid_frac": 0.5,
+   "image_size": 384
+  },
+  "qa": {
+   "severity_thresholds": [
+    0.1,
+    0.35
+   ],
+   "ambiguity_ratio": 1.2,
+   "ident_ambiguity_ratio": 1.5,
+   "max_presence_yes": 3,
+   "max_severity": 2,
+   "max_location": 2,
+   "p_absent_severity": 0.25
+  },
+  "cv": {
+   "n_folds": 3,
+   "n_tiles": 1800,
+   "seed": "auto",
+   "inner_val_frac": 0.1
+  },
+  "lora": {
+   "from_sweep": true,
+   "r": 16,
+   "alpha": 32,
+   "dropout": 0.05,
+   "targets": "qv_self_cross",
+   "lr": 0.001,
+   "weight_decay": 0.0,
+   "warmup_frac": 0.05
+  },
+  "train": {
+   "hedge_targets": true,
+   "caption_epochs": 4,
+   "vqa_epochs": 5,
+   "caption_batch": 16,
+   "vqa_images_per_step": 8,
+   "label_smoothing": 0.1,
+   "bf16": true,
+   "hard_ablation_folds": [
+    0
+   ],
+   "threads": 4
+  },
+  "eval": {
+   "vit_bf16": false,
+   "caption_beams": 3,
+   "caption_max_new_tokens": 40,
+   "caption_min_length": 5,
+   "vqa_max_new_tokens": 10
+  },
+  "robustness": {
+   "folds": [
+    0
+   ],
+   "n_images": 150,
+   "vit_bf16": true,
+   "perturbations": [
+    "gauss_noise_0.05",
+    "gauss_noise_0.10",
+    "blur_2",
+    "jpeg_10",
+    "dark_0.6",
+    "haze_0.4"
+   ]
+  }
+ },
+ "started": "Sat Oct 24 12:21:12 2026",
+ "folds": [
+  {
+   "n_train": 1200,
+   "n_test": 600,
+   "test_fingerprint": "7d0726f6ad1d",
+   "test_fields": 281
+  },
+  {
+   "n_train": 1200,
+   "n_test": 600,
+   "test_fingerprint": "dc6b5095778c",
+   "test_fields": 281
+  },
+  {
+   "n_train": 1200,
+   "n_test": 600,
+   "test_fingerprint": "5fecc46ab094",
+   "test_fields": 281
+  }
+ ]
+}

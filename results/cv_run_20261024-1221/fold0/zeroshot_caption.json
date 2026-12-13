@@ -1,0 +1,19 @@
+{
+ "metrics": {
+  "bleu1": 0.3435184851801324,
+  "bleu2": 0.2599208247375932,
+  "bleu3": 0.15654469554051123,
+  "bleu4": 0.10408274367153683,
+  "rougeL": 0.29114842657464907,
+  "cider": 0.014616071531037039,
+  "mention_p": 0.27906976744186046,
+  "mention_r": 0.01875,
+  "mention_f1": 0.03513909224011713,
+  "mention_exact": 0.018333333333333333,
+  "caption_hedge_rate_ambiguous": 0.0,
+  "caption_hedge_rate_clear": 0.0,
+  "n_caption_ambiguous": 117,
+  "n": 600
+ },
+ "_minutes": 3.0787025094032288
+}
