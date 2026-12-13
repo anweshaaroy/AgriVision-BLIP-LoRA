@@ -1,0 +1,22 @@
+# large / regenerable artefacts (see scripts/00_download_data.sh and README)
+data/
+checkpoints/
+work/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+report/*.aux
+report/*.log
+report/*.out
+report/*.bbl
+report/*.blg
+report/*.fdb_latexmk
+report/*.fls
+slides/*.aux
+slides/*.log
+slides/*.out
+slides/*.nav
+slides/*.snm
+slides/*.toc
+slides/*.fdb_latexmk
+slides/*.fls

@@ -1,0 +1,66 @@
+# Default configuration for the BLIP + LoRA crop-stress captioning / VQA project.
+# Any value can be overridden from the command line, e.g.  --set lora.r=8 cv.n_folds=5
+
+seed: 2026                       # seed for QA generation and image sub-sampling
+
+paths:
+  data_root: data/Agriculture-Vision-2021   # extracted 2021 supervised release
+  ckpt_dir: checkpoints                     # original BLIP .pth files + converted copies
+  work_dir: work                            # annotation table, QA json, embedding caches
+  results_dir: results                      # metrics, predictions, adapters, figures
+
+data:
+  source_splits: [train, val]    # both labelled splits are pooled; the official split is discarded
+  n_images: 2400                 # cross-validation pool (stratified by dominant anomaly)
+  n_dev_images: 400              # disjoint fields, used only for the LoRA hyper-parameter sweep
+  min_valid_frac: 0.5            # skip tiles that are mostly outside the field boundary
+  image_size: 384                # BLIP base caption/VQA resolution
+
+qa:
+  severity_thresholds: [0.10, 0.35]   # coverage fraction: mild < t0 <= moderate < t1 <= severe
+  ambiguity_ratio: 1.2                 # coverage within [t/r, t*r] of a threshold => ambiguous severity
+  ident_ambiguity_ratio: 1.5           # 2nd-largest anomaly >= largest/r => ambiguous main anomaly
+  max_presence_yes: 3
+  max_severity: 2
+  max_location: 2
+  p_absent_severity: 0.25
+
+cv:
+  n_folds: 3
+  n_tiles: 1800                  # stratified subsample of the CV pool actually used (CPU budget)
+  seed: auto                     # 'auto' draws a fresh split seed every run (it is logged, never re-read)
+  inner_val_frac: 0.1            # fields held out of each training fold for model selection
+
+lora:
+  from_sweep: true               # use the best setting of scripts/04_lora_sweep.py if it exists
+  r: 16
+  alpha: 32
+  dropout: 0.05
+  targets: qv_self_cross         # see agriblip.models.lora.TARGET_PRESETS
+  lr: 2.0e-4
+  weight_decay: 0.0
+  warmup_frac: 0.05
+
+train:
+  hedge_targets: true            # ambiguous items are supervised with hedged answers
+  caption_epochs: 4
+  vqa_epochs: 5
+  caption_batch: 16
+  vqa_images_per_step: 8
+  label_smoothing: 0.1           # as in BLIP's language-modelling loss
+  bf16: true                     # bfloat16 autocast (AMX) for the text side on CPU
+  hard_ablation_folds: [0]       # folds on which a VQA LoRA is also trained WITHOUT hedged targets
+  threads: 4
+
+eval:
+  vit_bf16: false                # main embedding caches use the fp32 ViT (faithful zero-shot baseline)
+  caption_beams: 3
+  caption_max_new_tokens: 40
+  caption_min_length: 5
+  vqa_max_new_tokens: 10
+
+robustness:
+  folds: [0]
+  n_images: 150
+  vit_bf16: true                 # clean and perturbed copies are encoded the same way
+  perturbations: [gauss_noise_0.05, gauss_noise_0.10, blur_2, jpeg_10, dark_0.6, haze_0.4]

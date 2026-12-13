@@ -1,0 +1,16 @@
+# Tested with Python 3.13 (CPU only; an Intel CPU with AMX-BF16 was used for all reported runs)
+torch>=2.4
+transformers>=5.0
+peft>=0.17
+numpy
+pandas
+scipy
+scikit-learn
+pillow
+pyyaml
+nltk
+rouge-score
+pycocoevalcap
+matplotlib
+jupyter
+nbconvert
